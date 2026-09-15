@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /concepts/
+
+Sitemap: https://weizhe-wang-research.aaronweizhewang.chatgpt.site/sitemap.xml

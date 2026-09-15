@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowUpRight, Mail } from 'lucide-react';
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
@@ -21,9 +20,9 @@ export default function Home() {
             growth across firms and places.
           </p>
           <div className="hero-actions">
-            <Link className="button button-primary" href="/research">
+            <a className="button button-primary" href="/research/">
               View research <ArrowUpRight size={17} aria-hidden="true" />
-            </Link>
+            </a>
             <a className="button button-quiet" href={`mailto:${site.emails.work}`}>
               <Mail size={16} aria-hidden="true" /> Get in touch
             </a>
@@ -57,9 +56,9 @@ export default function Home() {
             <p className="eyebrow">Current work</p>
             <h2 id="selected-work">Selected research</h2>
           </div>
-          <Link className="text-link" href="/research">
+          <a className="text-link" href="/research/">
             All projects <ArrowUpRight size={15} aria-hidden="true" />
-          </Link>
+          </a>
         </div>
 
         <div className="paper-list">
