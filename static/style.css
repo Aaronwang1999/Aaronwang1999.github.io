@@ -85,7 +85,7 @@ main { padding-bottom: 4.5rem; }
 
 .intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 16rem;
+  grid-template-columns: minmax(0, 1fr) 13.5rem;
   gap: 3.5rem;
   align-items: start;
   padding: 3.75rem 0 1rem;
@@ -266,7 +266,7 @@ details p {
   .site-header .wrap { padding-top: 1.4rem; }
   .nav { gap: 1.1rem; }
   .intro { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2.25rem; }
-  .portrait { order: -1; width: min(15rem, 72%); margin: 0; }
+  .portrait { order: -1; width: min(12.5rem, 60%); margin: 0; }
   .facts div,
   .presentations div { grid-template-columns: 1fr; gap: 0.1rem; }
   .facts dt { padding-top: 0; }
