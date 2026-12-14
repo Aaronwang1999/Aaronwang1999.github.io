@@ -140,6 +140,11 @@ wts.onload = function(){{ wtsl7({wid},5); }};
 def page(*, path: str, title: str, description: str, body: str, profile: dict,
          css_version: str, extra_head: str = "") -> str:
     site = profile["site_url"].rstrip("/")
+    verify = ""
+    if profile.get("google_site_verification"):
+        verify += f'<meta name="google-site-verification" content="{esc(profile["google_site_verification"])}">\n'
+    if profile.get("bing_site_verification"):
+        verify += f'<meta name="msvalidate.01" content="{esc(profile["bing_site_verification"])}">\n'
     current = ' aria-current="page"'
     nav = "".join(
         f'<a href="{href}"{current if href == path else ""}>{label}</a>'
@@ -162,7 +167,7 @@ def page(*, path: str, title: str, description: str, body: str, profile: dict,
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css?v={css_version}">
-{extra_head}</head>
+{verify}{extra_head}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
