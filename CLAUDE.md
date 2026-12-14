@@ -29,6 +29,10 @@ Claude keeps this site current as the owner's research changes. The owner should
 5. Build, preview desktop and mobile, and run the leak check in `CLAUDE.local.md`.
 6. Commit and push only when the owner asks.
 
+## Search engines
+
+Never remove the Google and Bing verification tags (`google_site_verification`, `bing_site_verification` in `content/profile.toml`) or `static/google38a3cd568dabc092.html`. Google Search Console stops treating the site as verified without them.
+
 ## Writing rules
 
 - Copy abstracts verbatim from the newest paper PDF or CV. Do not rewrite them or change numbers.
