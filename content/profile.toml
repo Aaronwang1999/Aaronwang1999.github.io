@@ -16,8 +16,8 @@ site_url = "https://aaronwang1999.github.io"
 photo = "/images/portrait.jpg"
 
 # Ownership checks for Google Search Console and Bing Webmaster Tools.
-# If Search Console gives a different code for aaronwang1999.github.io, replace it here.
-google_site_verification = "QT5w8-WGMSmcRA0dqWr2rlKRvFo92cgM4Hi3eBwO_g8"
+# Google code is for the aaronwang1999.github.io property (set 2026-12-14).
+google_site_verification = "0yHG4aOun_FaEsOG8iXUA1rzKfMqZyL5IKBhGs62EHM"
 bing_site_verification = "CE687AF60D574FC090333D5EC0F599A6"
 
 # Web-Stat visit counter (owner's account). Remove the line to turn it off.
