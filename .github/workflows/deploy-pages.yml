@@ -10,6 +10,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: pages
@@ -45,6 +46,22 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
+      # While the repository's Pages source is still "Deploy from a branch",
+      # GitHub also runs its own branch build on every push. Deploy after it
+      # so this build is the one that stays live.
+      - name: Wait for the branch-mode Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            state=$(gh api "repos/${{ github.repository }}/actions/runs?head_sha=${{ github.sha }}" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment") | .status] | join(",")')
+            echo "branch build status: ${state:-none}"
+            if [ -n "$state" ] && ! echo "$state" | tr ',' '\n' | grep -qv '^completed$'; then break; fi
+            if [ -z "$state" ] && [ "$i" -ge 6 ]; then break; fi
+            sleep 10
+          done
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
