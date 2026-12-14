@@ -1,0 +1,25 @@
+# Notes shared on the Resources page.
+
+intro = "Notes I wrote while learning, shared in case they help other students."
+
+[[note]]
+title = "Causality: An Overview"
+description = "A short guide to causal questions and empirical research design."
+url = "https://www.dropbox.com/scl/fi/rcsp70q7byezzx6z41kog/Causality-An-Overiew_Weizhe-Wang.pdf?rlkey=b34yddjx0qjmqjtwn9mj7l2a7&st=t5r27thu&dl=0"
+
+[[note]]
+title = "Learn Advanced Macro as a Beginner"
+description = "My reading of advanced macroeconomics, written for first-year Ph.D. students preparing for the qualifying exam."
+url = "https://www.dropbox.com/scl/fi/4m3yksl9ttf3r60az33hp/Weizhe_LAMAB.pdf?rlkey=vu23p8ljafbld8lb39ydycsss&st=rj94rjf5&dl=0"
+
+[[note]]
+title = "Quantitative Methods in Macroeconomics"
+description = "Notes drawn from Professor Chahrour’s course on numerical methods."
+url = "https://www.dropbox.com/scl/fi/hjm3swcw082spj9441f85/Numerical_Method.pdf?rlkey=gj0066kik7v0s9tecullf2xmv&st=riy3dqr5&dl=0"
+related_label = "Course website"
+related_url = "https://www.chahrour.net/teaching/numerical-methods-for-economists"
+
+[[note]]
+title = "Notes on the New Keynesian Model"
+description = "Notes drawn from Professor Nimark’s course."
+url = "https://www.dropbox.com/scl/fi/zgddp6ccfm4468ck8evzh/PS_Macro_Notes.pdf?rlkey=r7sioh8iv8sgsivpcdaq02i7o&st=kxf65513&dl=0"

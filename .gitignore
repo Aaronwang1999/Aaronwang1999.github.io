@@ -1,39 +1,15 @@
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# Build output (GitHub Actions rebuilds it on every push)
+/_site/
 
-# testing
-/coverage
+# Old Vinext version, kept locally for reference only
+/_legacy_vinext/
 
-# next.js
-/.next/
-/.vinext/
-/out/
+# Private publishing rules and local tool settings
+CLAUDE.local.md
+/.claude/
 
-# misc
+# OS and editor files
 .DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# local environment
-.env*
-
-# deployment and generated files
-.vercel
-next-env.d.ts
-/dist/
-/.sites-runtime/
-/.wrangler/
-/outputs/
-/work/
+Thumbs.db
+desktop.ini
+__pycache__/

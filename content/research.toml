@@ -1,0 +1,146 @@
+# Research shown on the website.
+#
+# Each [[paper]] belongs to one section:
+#   jmp       Job market papers
+#   working   Working papers
+#   progress  Work in progress
+#   published Pre-doctoral publications
+#
+# Optional fields: coauthors, abstract, pdf, version, status, notes,
+# journal, journal_cn, citation, link.
+# A paper without `abstract` is listed by title only.
+# Before adding an abstract, a PDF, or a new project, check CLAUDE.local.md
+# for what may be made public.
+
+[coauthor_urls]
+"Sheng Cai" = "https://sheng-cai.com/"
+"Wei Xiang" = "https://sites.google.com/view/wei-xiang"
+"Xiaojie Liu" = "https://xiaojieliu.weebly.com/"
+"Qihang Zhang" = "https://qihangzhang.weebly.com/"
+
+# ---------------------------------------------------------------- Job market
+
+[[paper]]
+section = "jmp"
+title = "The Nature of the Firm in the 21st Century"
+
+[[paper]]
+section = "jmp"
+title = "The Firm as a Commitment Technology"
+
+# ------------------------------------------------------------ Working papers
+
+[[paper]]
+section = "working"
+title = "The Misallocated Innovation Subsidies in Space"
+coauthors = ["Sheng Cai", "Ningyuan Jia", "Wei Xiang"]
+status = "Draft available upon request"
+abstract = """
+Knowledge spillovers provide a standard Pigouvian justification for innovation subsidies, but the benefits and costs of these subsidies depend on the geographic distribution of knowledge flows. We examine the optimal spatial allocation of innovation subsidies when firms choose between innovation and imitation, and both activities compete for scarce local research resources. Chinese manufacturers innovate more and learn less after subsidies begin, more so where outside knowledge is easier to reach. In a dynamic spatial model, compared to the equilibrium growth path under 2010 incentives, the BGP-optimized policy increases incentives in some regions and reduces them in others, resulting in a 13.65% increase in long-run productivity and a 6.71% increase in household welfare.
+"""
+
+[[paper]]
+section = "working"
+title = "The Imitation Margin and Optimal Innovation Policy"
+coauthors = ["Sheng Cai", "Ningyuan Jia", "Wei Xiang"]
+status = "Draft available upon request"
+abstract = """
+What do innovation subsidies cost in forgone technology adoption? We measure learning as the part of firm productivity that own innovation does not explain, and check it against recorded technology purchases and imitative patent text. Chinese manufacturers innovate more and learn less once subsidies begin, productivity can fall, and both responses disappear when subsidies end. In a dynamic model, we show the aggregate importance of this mechanism and the corresponding optimal innovation policies.
+"""
+
+[[paper]]
+section = "working"
+title = "Trade Integration, Imitation, and Productivity Growth in China"
+coauthors = ["Zhong Zhao", "Xianqiang Zou"]
+pdf = "/papers/Wang_Zhao_Zou_Trade_Integration.pdf"
+version = "October 2026"
+notes = [
+  "UEA Prize for Best Student Paper, Honorable Mention, 2024",
+  "Best Paper, 4th Annual International Conference on Development Theory in China, 2022",
+  "Previously circulated as “E Pluribus Unum: Growing TFP from Regional Trade”",
+]
+abstract = """
+Can trade integration raise productivity while reducing innovation? Exploiting the staggered rollout of a Chinese urban integration policy that lowered local protectionism and expanded trade, we estimate that the policy increased firm-level total factor productivity by 7.8 percent while reducing patent applications. Evidence supports an imitation–innovation trade-off: cheaper access to external knowledge shifted firms from in-house innovation toward imitation. Gains were concentrated among non-patenting firms in the middle of the productivity distribution, while intercity patent transfers, citations, joint applications, and technological similarity increased. Extrapolation implies aggregate manufacturing productivity gains of 2.1–8.3 percent, and a calibrated model confirms imitation’s central role.
+"""
+
+[[paper]]
+section = "working"
+title = "Search Frictions and the Origins of Markups in Production Networks"
+coauthors = ["Xinghua Deng", "Ningyuan Jia"]
+
+# ---------------------------------------------------------- Work in progress
+
+[[paper]]
+section = "progress"
+title = "The Political Economy of Policy Innovation"
+coauthors = ["Qihang Zhang"]
+
+[[paper]]
+section = "progress"
+title = "State-Dependent Dynamic Gains from Trade"
+coauthors = ["Ningyuan Jia", "Huben Liu"]
+
+[[paper]]
+section = "progress"
+title = "When Subsidies Spark Markets for Ideas: University Commercialization and Growth in China"
+coauthors = ["Xiaojie Liu"]
+abstract = """
+How do institutions for patent transfer affect economic growth in developing countries? Exploiting the staggered rollout of China’s National University Science Parks (NUSP) program following a Bayh-Dole-style reform, we find that NUSP designation increases university patenting and patent transfers, shifts research toward applied projects, stimulates firm entry, and raises the likelihood that inventors become founders. Incumbents respond by filing more patents to pre-empt entry but show no productivity gains. Importantly, excluding park-resident firms does not affect our results. NUSP’s impact operates through newly emerged patent-evaluation and finance intermediaries that reduce information asymmetry in patent markets and alleviate financial constraint, which benefits firms outside parks unintentionally. We develop an endogenous growth model with search frictions between universities and firms, showing that NUSP enhances growth through improved matching: higher university innovation, greater firm entry, and higher absorptive capacity of entrants.
+"""
+
+# ------------------------------------------- Pre-doctoral publications (Chinese)
+
+[[paper]]
+section = "published"
+title = "How to Get Through the “Last Mile” of Technology Transfer of Universities?"
+coauthors = ["Kai Hu"]
+journal = "The Journal of Quantitative & Technical Economics"
+journal_cn = "数量经济技术经济研究"
+citation = "2023, 40(4): 5–27"
+notes = ["Lead article; corresponding author"]
+abstract = """
+University Technology Transfer (UTT) is of utmost significance for high-quality economic development, while TTO is a key system for a breakthrough in the “last mile” of UTT. In this paper, we conduct an in-depth examination of the causal relationship and key mechanisms between TTO and UTT. By matching the TTO-patent transfer data of universities and adopting the PSM-DID method, we find that the TTO has a causal influence on promoting patent transfer, especially on non-cooperative patent transfer. The conclusion is confirmed by the pre-trend parallel test using the event analysis method (ESA), the Tobit model regression, the exclusion of related policy, the staggered-DID model test using the Callaway and Sant’Anna robust estimator, and the placebo test. The promotion of UTT caused by the TTO system is through the demand matching effect and patent quality effect. These two mechanisms are identified by the proportion of the entrusted funds from enterprises and institutions for scientific and technological activities and the number of main national awards. The empirical test reveals that the TTO system plays a significant role in these two mechanisms. Furthermore, by examining the heterogeneity between TTO and UTT, we reveal that the higher the age of the TTO, the administrative level of the TTO, the industry background, the social prestige, and the level of intellectual property protection, the more prominent the effect caused by the TTO system. Conversely, we also find that the TTO has a limited relationship with the income of the technology transfer contract which reflects that the system of TTO only has a quantal effect but not a value effect on technology transfer. The paper provides a reform direction for improving the organizational system of technology transfer in colleges and universities.
+"""
+
+[[paper]]
+section = "published"
+title = "Efficient Utilization of the Talents: System Gravity, Allocation of Talents and the Growth of Productivity"
+coauthors = ["Kai Hu", "Zhong Zhao"]
+journal = "China Economic Quarterly"
+journal_cn = "经济学季刊"
+citation = "2024, 24(1): 605–623"
+notes = ["Lead author; Highest Honor Undergraduate Thesis"]
+abstract = """
+Why does China’s Total Factor Productivity (TFP) still significantly lag behind developed countries? This paper provides new explanation for this macroeconomic quandary from the perspective of the distortion in the allocation of human capital. We demonstrate that a series of comparative advantages in the state-owned sector leads to an excessive allocation of talent to these sectors, thereby constraining productivity growth. Hence, we refer to these comparative advantages as “system gravity.” Theoretically, we construct a two-sector model to illustrate that excessive system gravity allocates too much talent to the state-owned sector, which has lower incentives for innovation, thereby stifling the overall level of innovation and further suppressing the improvement of aggregate productivity through diminishing the spillover effects of innovation. Empirical studies find that explicit system gravity inhibits the enhancement of firms’ TFP by at least 7%. The magnitude of this effect is influenced by the implicit system gravity, including the social networks, rent-seeking, and advantages in welfare and wage security of the state-owned sector. We utilize the “anti-corruption campaign” and “wage restriction orders” as exogenous shocks of explicit and implicit system gravity, and adopt the proportion of local officials with a background in science and engineering as an instrumental variable strategy, providing causal evidence for the above conclusions. This article offers directions for optimizing policies to enhance TFP, contributing to the development of resource allocation theory.
+"""
+
+# ------------------------------------------------------------- Presentations
+# Copied from the CV. Newest first.
+
+[[presentations]]
+period = "2026"
+venues = [
+  "Econometric Society Asia Meeting (HKU)",
+  "SMU-Jinan Conference on Urban and Regional Economics (SMU)",
+  "Cornell Macro Lunch",
+  "21st Economics Graduate Student Conference (WUSTL)",
+  "AFA Ph.D. Poster Session",
+]
+
+[[presentations]]
+period = "2024–2025"
+venues = [
+  "European Meeting of the Urban Economics Association (Aalborg)",
+  "Dynamic Quantitative Trade (UW–Madison)",
+  "China International Conference in Macroeconomics (CUHK)",
+  "China Economics Summer Institute (PKU)",
+  "CES North America Conference (Bucknell)",
+]
+
+[[presentations]]
+period = "2021–2023"
+venues = [
+  "Hong Kong Economic Association Biennial Conference (HKU), 2023",
+  "International Conference on Development Theory in China, 2022",
+  "China Economics Annual Conference, 2021",
+]

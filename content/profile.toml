@@ -1,0 +1,34 @@
+# Personal information shown on every page.
+# Keep this in step with the newest CV in E:\Dropbox\_CV\<date>\cv.tex.
+
+name = "Weizhe (Aaron) Wang"
+short_name = "Weizhe Wang"
+position = "Ph.D. Candidate in Economics"
+institution = "Cornell University"
+department = "Department of Economics, Cornell University"
+department_url = "https://economics.cornell.edu/"
+
+email = "ww572@cornell.edu"
+office = ["404 Uris Hall", "Cornell University", "Ithaca, NY 14853"]
+github = "https://github.com/Aaronwang1999"
+
+site_url = "https://aaronwang1999.github.io"
+photo = "/images/portrait.jpg"
+
+# Web-Stat visit counter (owner's account). Remove the line to turn it off.
+webstat_id = 2193855
+
+# Month shown in the footer. Change it whenever the content changes.
+updated = "December 2026"
+
+fields_primary = ["Macroeconomics", "Economic Growth and Innovation", "Theory of the Firm"]
+fields_secondary = ["Spatial Economics", "Firm Dynamics and Production Networks"]
+
+# Paragraphs are separated by a blank line.
+bio = """
+I am a Ph.D. candidate in economics at Cornell University. I work in macroeconomics, the theory of the firm, and economic growth.
+
+My research asks how firms, markets, and production networks emerge from individual decisions and change over time, and how they shape aggregate productivity, growth, and welfare. I combine economic theory with micro-level data, using causal inference and quantitative equilibrium models.
+"""
+
+description = "Weizhe (Aaron) Wang is a Ph.D. candidate in economics at Cornell University working on macroeconomics, economic growth and innovation, and the theory of the firm."
