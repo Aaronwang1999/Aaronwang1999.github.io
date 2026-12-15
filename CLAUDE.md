@@ -31,7 +31,7 @@ Claude keeps this site current as the owner's research changes. The owner should
 
 ## Search engines
 
-Never remove the Google and Bing verification tags (`google_site_verification`, `bing_site_verification` in `content/profile.toml`) or `static/google38a3cd568dabc092.html`. Google Search Console stops treating the site as verified without them.
+Never remove the Google and Bing verification tags (`google_site_verification`, `bing_site_verification` in `content/profile.toml`), `static/google38a3cd568dabc092.html`, or `static/BingSiteAuth.xml`. Google Search Console and Bing Webmaster Tools stop treating the site as verified without them.
 
 ## Writing rules
 
