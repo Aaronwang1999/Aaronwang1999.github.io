@@ -239,6 +239,26 @@ details p {
 .presentations dd { margin: 0; color: var(--ink-2); }
 
 /* agenda */
+.core { padding-top: 2.25rem; }
+.core h2 {
+  margin: 0 0 0.7rem;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.core-question {
+  max-width: 44rem;
+  margin: 0;
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--accent);
+  font-size: clamp(1.2rem, 2.4vw, 1.42rem);
+  line-height: 1.45;
+  letter-spacing: -0.004em;
+}
+.core-question + p { max-width: var(--reading); margin: 1.1rem 0 0; color: var(--ink-2); }
 .themes { margin-top: 2.5rem; }
 .theme { padding: 2.1rem 0 2.2rem; border-top: 1px solid var(--rule); }
 .theme:last-child { border-bottom: 1px solid var(--rule); }

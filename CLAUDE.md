@@ -9,7 +9,7 @@ Claude keeps this site current as the owner's research changes. The owner should
 - `content/profile.toml`: name, position, bio, fields, contact, `updated` month
 - `content/research.toml`: every paper (sections `jmp`, `working`, `progress`, `published`), coauthor links, presentations
 - `content/resources.toml`: study notes
-- `content/agenda.toml`: the Research Agenda page (five questions, epigraphs checked against the original texts, approach paragraph)
+- `content/agenda.toml`: the Research Agenda page (core question and five sub-questions, epigraphs checked against the original texts, approach paragraph)
 - `static/`: `style.css`, favicon, `images/`, `papers/` (served at `/papers/...`)
 - `build.py`: standard-library Python generator; writes `_site/`
 - `.github/workflows/deploy-pages.yml`: builds and deploys to https://aaronwang1999.github.io on every push to `main`

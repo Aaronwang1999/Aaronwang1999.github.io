@@ -248,7 +248,10 @@ def agenda_page(agenda: dict) -> str:
             f'<p class="theme-question">{esc(squash(theme["question"]))}</p>{papers}</section>'
         )
     approach = agenda["approach"]
-    return (f'<header class="page-head"><h1>Research Agenda</h1>{paragraphs(agenda["intro"])}</header>'
+    core = (f'<section class="core" aria-labelledby="core-h"><h2 id="core-h">Core question</h2>'
+            f'<p class="core-question">{esc(squash(agenda["core_question"]))}</p>'
+            f'{paragraphs(agenda["intro"])}</section>')
+    return (f'<header class="page-head"><h1>Research Agenda</h1></header>{core}'
             f'<div class="themes">{"".join(themes)}</div>'
             f'<section class="block approach" id="approach" aria-labelledby="approach-h">'
             f'<h2 id="approach-h">{esc(approach["title"])}</h2>{paragraphs(approach["text"])}</section>')

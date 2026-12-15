@@ -1,13 +1,17 @@
 # Research agenda page (/agenda/).
 #
-# The five questions are the owner's own wording (2026-12-14); keep them verbatim.
+# The five sub-questions are the owner's own wording (2026-12-14); keep them verbatim.
 # Each epigraph was checked word for word against the original text on 2026-12-14.
 # In a quote, *word* is set in italics (as in the original).
 # `papers` must match titles in research.toml exactly; they link to /research/.
 # Never list a project that CLAUDE.local.md keeps off the site.
 
+# The core question is the owner's own sentence; keep it verbatim.
+# Its source is noted in CLAUDE.local.md.
+core_question = "How do the relationships through which goods, ideas, and promises flow form under frictions, and how does the structure they create shape productivity, growth, and welfare?"
+
 intro = """
-Five questions organize my research. Each asks how something that economic models often take as given arises from individual decisions.
+I split it into five questions, one for each place where this structure forms: the firm, the market, production, the growth process, and institutions.
 """
 
 [[theme]]
