@@ -10,6 +10,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import re
 import shutil
 import tomllib
 from datetime import date
@@ -28,7 +29,8 @@ SECTIONS = [
 ]
 SECTION_IDS = {key for key, _ in SECTIONS}
 
-NAV = [("/research/", "Research"), ("/resources/", "Resources")]
+NAV = [("/research/", "Research"), ("/agenda/", "Agenda"), ("/resources/", "Resources")]
+PAGES = ("/", "/research/", "/agenda/", "/resources/")
 
 
 def load(name: str) -> dict:
@@ -47,6 +49,11 @@ def squash(text: str) -> str:
 def paragraphs(text: str) -> str:
     parts = [squash(p) for p in text.strip().split("\n\n") if p.strip()]
     return "".join(f"<p>{esc(p)}</p>" for p in parts)
+
+
+def emph(text: str) -> str:
+    """Escape text, then set *word* in italics."""
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(squash(text)))
 
 
 def join_names(names: list[str]) -> str:
@@ -225,6 +232,28 @@ def research_page(research: dict) -> str:
     return f'<header class="page-head"><h1>Research</h1></header>{sections}{talks}'
 
 
+def agenda_page(agenda: dict) -> str:
+    themes = []
+    for theme in agenda["theme"]:
+        tid = slugify(theme["title"])
+        papers = ""
+        if theme.get("papers"):
+            links = "".join(f'<li><a href="/research/#{slugify(t)}">{esc(t)}</a></li>' for t in theme["papers"])
+            papers = f'<div class="theme-papers"><span>Papers</span><ul>{links}</ul></div>'
+        themes.append(
+            f'<section class="theme" id="{tid}" aria-labelledby="{tid}-h">'
+            f'<h2 id="{tid}-h">{esc(theme["title"])}</h2>'
+            f'<figure class="epigraph"><blockquote><p>“{emph(theme["quote"])}”</p></blockquote>'
+            f'<figcaption>{esc(theme["author"])}, <cite>{esc(theme["source"])}</cite> ({esc(theme["year"])})</figcaption></figure>'
+            f'<p class="theme-question">{esc(squash(theme["question"]))}</p>{papers}</section>'
+        )
+    approach = agenda["approach"]
+    return (f'<header class="page-head"><h1>Research Agenda</h1>{paragraphs(agenda["intro"])}</header>'
+            f'<div class="themes">{"".join(themes)}</div>'
+            f'<section class="block approach" id="approach" aria-labelledby="approach-h">'
+            f'<h2 id="approach-h">{esc(approach["title"])}</h2>{paragraphs(approach["text"])}</section>')
+
+
 def resources_page(resources: dict) -> str:
     items = []
     for note in resources["note"]:
@@ -269,7 +298,12 @@ def person_schema(profile: dict) -> str:
 # ---------------------------------------------------------------------- build
 
 
-def check(research: dict) -> None:
+def check(research: dict, agenda: dict) -> None:
+    titles = {p["title"] for p in research["paper"]}
+    for theme in agenda["theme"]:
+        for t in theme.get("papers", []):
+            if t not in titles:
+                raise SystemExit(f"Agenda theme {theme['title']!r} lists unknown paper {t!r}")
     for p in research["paper"]:
         if p.get("section") not in SECTION_IDS:
             raise SystemExit(f"Unknown section {p.get('section')!r} for paper {p.get('title')!r}")
@@ -313,7 +347,8 @@ def remove_stale() -> None:
 
 def main() -> None:
     profile, research, resources = load("profile"), load("research"), load("resources")
-    check(research)
+    agenda = load("agenda")
+    check(research, agenda)
 
     copy_static()
     css_version = hashlib.sha256((STATIC / "style.css").read_bytes()).hexdigest()[:10]
@@ -328,6 +363,10 @@ def main() -> None:
         path="/research/", title=f"Research · {name}",
         description=f"Job market papers, working papers, work in progress, and publications by {name}.",
         body=research_page(research), **common))
+    write("agenda/index.html", page(
+        path="/agenda/", title=f"Research Agenda · {name}",
+        description=f"The questions behind the research of {name}: firms, markets, production structure, growth, and institutions.",
+        body=agenda_page(agenda), **common))
     write("resources/index.html", page(
         path="/resources/", title=f"Resources · {name}",
         description=f"Study notes on macroeconomics and empirical methods by {name}.",
@@ -339,7 +378,7 @@ def main() -> None:
     site = profile["site_url"].rstrip("/")
     today = date.today().isoformat()
     urls = "".join(f"<url><loc>{site}{p}</loc><lastmod>{today}</lastmod></url>"
-                   for p in ("/", "/research/", "/resources/"))
+                   for p in PAGES)
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n")

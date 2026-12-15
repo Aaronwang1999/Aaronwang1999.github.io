@@ -9,6 +9,7 @@ Claude keeps this site current as the owner's research changes. The owner should
 - `content/profile.toml`: name, position, bio, fields, contact, `updated` month
 - `content/research.toml`: every paper (sections `jmp`, `working`, `progress`, `published`), coauthor links, presentations
 - `content/resources.toml`: study notes
+- `content/agenda.toml`: the Research Agenda page (five questions, epigraphs checked against the original texts, approach paragraph)
 - `static/`: `style.css`, favicon, `images/`, `papers/` (served at `/papers/...`)
 - `build.py`: standard-library Python generator; writes `_site/`
 - `.github/workflows/deploy-pages.yml`: builds and deploys to https://aaronwang1999.github.io on every push to `main`
@@ -35,7 +36,8 @@ Never remove the Google and Bing verification tags (`google_site_verification`, 
 
 ## Writing rules
 
-- Copy abstracts verbatim from the newest paper PDF or CV. Do not rewrite them or change numbers.
+- Copy abstracts verbatim from the newest paper draft (the CV only when the draft has none). Do not rewrite them or change numbers.
+- Quote an epigraph only after checking it word for word against the original text.
 - New English prose goes through the owner's humanizer pass. No em dashes; keep en dashes in numeric ranges.
 - Use "Weizhe (Aaron) Wang" in headings and "Weizhe Wang" in metadata.
 - Coauthor links go in `[coauthor_urls]`; drop a link if the page is dead or out of date.

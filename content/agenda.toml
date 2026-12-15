@@ -1,0 +1,79 @@
+# Research agenda page (/agenda/).
+#
+# The five questions are the owner's own wording (2026-12-14); keep them verbatim.
+# Each epigraph was checked word for word against the original text on 2026-12-14.
+# In a quote, *word* is set in italics (as in the original).
+# `papers` must match titles in research.toml exactly; they link to /research/.
+# Never list a project that CLAUDE.local.md keeps off the site.
+
+intro = """
+Five questions organize my research. Each asks how something that economic models often take as given arises from individual decisions.
+"""
+
+[[theme]]
+title = "The Endogenous Firm"
+question = "Why do firms exist, how do they organize economic activities, and what determines their boundaries and product scope?"
+quote = "The main reason why it is profitable to establish a firm would seem to be that there is a cost of using the price mechanism."
+author = "Ronald H. Coase"
+source = "The Nature of the Firm"
+year = "1937"
+papers = [
+  "The Nature of the Firm in the 21st Century",
+  "The Firm as a Commitment Technology",
+]
+
+[[theme]]
+title = "The Endogenous Market"
+question = "What determines market power and markups, and how do market frictions shape aggregate efficiency?"
+# JPE 69(3), p. 213. The italic "is" is Stigler's.
+quote = "One should hardly have to tell academicians that information is a valuable resource: knowledge *is* power. And yet it occupies a slum dwelling in the town of economics."
+author = "George J. Stigler"
+source = "The Economics of Information"
+year = "1961"
+papers = [
+  "Search Frictions and the Origins of Markups in Production Networks",
+]
+
+[[theme]]
+title = "The Endogenous Production Structure"
+question = "How do production technologies and networks emerge and evolve, and what are their aggregate implications?"
+# Economic Journal 38(152), p. 533.
+quote = "Adam Smith’s dictum amounts to the theorem that the division of labour depends in large part upon the division of labour."
+author = "Allyn A. Young"
+source = "Increasing Returns and Economic Progress"
+year = "1928"
+papers = []
+
+[[theme]]
+title = "The Endogenous Growth Process"
+question = "How do economic agents allocate resources between innovation and imitation, and how do knowledge diffusion, trade, and industrial policies shape economic growth?"
+# Book IV, Chapter X, section 3.
+quote = "The mysteries of the trade become no mysteries; but are as it were in the air, and children learn many of them unconsciously."
+author = "Alfred Marshall"
+source = "Principles of Economics"
+year = "1890"
+papers = [
+  "Trade Integration, Imitation, and Productivity Growth in China",
+  "The Misallocated Innovation Subsidies in Space",
+  "The Imitation Margin and Optimal Innovation Policy",
+  "State-Dependent Dynamic Gains from Trade",
+  "When Subsidies Spark Markets for Ideas: University Commercialization and Growth in China",
+]
+
+[[theme]]
+title = "The Endogenous Institutional Structure"
+question = "How do economic and political forces shape institutional change, and how does such change affect economic performance?"
+# Journal of Economic Perspectives 5(1), p. 97 (first sentence).
+quote = "Institutions are the humanly devised constraints that structure political, economic and social interaction."
+author = "Douglass C. North"
+source = "Institutions"
+year = "1991"
+papers = [
+  "The Political Economy of Policy Innovation",
+]
+
+[approach]
+title = "Approach"
+text = """
+Each project starts from an aggregate question and looks for the individual decisions behind it. I model those decisions and test the mechanism in micro data, using quasi-experimental variation. The same data then discipline the model, which I use to measure the aggregate effects on productivity, growth, and welfare and to evaluate policy.
+"""

@@ -238,6 +238,40 @@ details p {
 .presentations dt { padding-top: 0.12rem; color: var(--ink-3); font-family: var(--sans); font-size: 0.85rem; }
 .presentations dd { margin: 0; color: var(--ink-2); }
 
+/* agenda */
+.themes { margin-top: 2.5rem; }
+.theme { padding: 2.1rem 0 2.2rem; border-top: 1px solid var(--rule); }
+.theme:last-child { border-bottom: 1px solid var(--rule); }
+.theme h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.006em;
+}
+.epigraph { max-width: 34rem; margin: 1.05rem 0 1.25rem; padding-left: 1.1rem; border-left: 2px solid var(--rule); }
+.epigraph blockquote { margin: 0; }
+.epigraph blockquote p { margin: 0; color: var(--ink-2); font-size: 0.97rem; font-style: italic; line-height: 1.6; }
+.epigraph blockquote em { font-style: normal; }
+.epigraph figcaption { margin-top: 0.4rem; color: var(--ink-3); font-family: var(--sans); font-size: 0.76rem; }
+.theme-question { max-width: var(--reading); margin: 0; font-size: 1.06rem; line-height: 1.6; }
+.theme-papers {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 1rem;
+  max-width: var(--reading);
+  margin: 0.95rem 0 0;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.theme-papers span { padding-top: 0.12rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+.theme-papers ul { display: grid; gap: 0.3rem; margin: 0; padding: 0; list-style: none; }
+.theme-papers a { color: var(--accent); text-decoration: none; }
+.theme-papers a:hover { text-decoration: underline; }
+.approach p { max-width: var(--reading); margin: 0.2rem 0 0; }
+
 .note-desc { margin: 0.25rem 0 0; color: var(--ink-2); }
 .related { margin-left: 0.35rem; color: var(--accent); font-family: var(--sans); font-size: 0.8rem; text-decoration: none; }
 .related:hover { text-decoration: underline; }
@@ -263,13 +297,16 @@ details p {
 
 @media (max-width: 700px) {
   html { font-size: 100%; }
-  .site-header .wrap { padding-top: 1.4rem; }
-  .nav { gap: 1.1rem; }
+  .site-header .wrap { flex-wrap: wrap; row-gap: 0.5rem; padding-top: 1.4rem; }
+  .brand { white-space: nowrap; }
+  .nav { gap: 0.9rem; }
+  .nav a { letter-spacing: 0.06em; }
   .intro { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2.25rem; }
   .portrait { order: -1; width: min(12.5rem, 60%); margin: 0; }
   .facts div,
   .presentations div { grid-template-columns: 1fr; gap: 0.1rem; }
   .facts dt { padding-top: 0; }
+  .theme-papers { grid-template-columns: 1fr; gap: 0.3rem; }
   .page-head { padding-top: 2.25rem; }
 }
 

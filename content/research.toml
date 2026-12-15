@@ -23,10 +23,16 @@
 [[paper]]
 section = "jmp"
 title = "The Nature of the Firm in the 21st Century"
+abstract = """
+Why does one owner hold many legal entities that barely trade with each other? Combining the ownership records of all registered Chinese firms with value-added tax invoices, we find that after two units come under one owner, a shared customer that leaves one unit becomes 7.2 percentage points more likely to leave the other as well. The evidence supports a pooling of relational incentives: entities share an owner because they share customers. A customer can answer a broken promise by one unit with all the business it does with the owner, so the relationships of all the owner’s units back the promises of each. Consistent with pooling, after a liquidity shock to the seller the probability that a relationship continues falls by a smaller proportion when the customer also buys from another unit of the same owner than when it also buys from an independent nearby firm; a breakup with one unit spreads to the owner’s other units; and owners add units that already share customers and suppliers with their firms. In a calibrated model, multi-entity firms offset 2.6 percent of the trading relationships lost to weak contract enforcement, and more where enforcement is weaker.
+"""
 
 [[paper]]
 section = "jmp"
 title = "The Firm as a Commitment Technology"
+abstract = """
+In theories of the firm, one owner gains from what passes between its units, yet most firms’ units barely trade with each other. We argue that a firm is a commitment technology: it helps units that share customers keep their promises. A customer sees whether a supplier delivers, not what delivering costs, so it cannot excuse any failure. Cash-poor suppliers cannot pay fines, so punishment destroys trade. A customer can cut trade with all of one owner’s units, so the owner has more to lose. No agreement among separate owners matches one owner once enough units serve a customer: only those who know a unit’s costs can tell why it failed. Such knowledge is costly, so firms take in only units that share enough customers. Applied to Chinese trade data, the theory implies that punishment destroys at least 4 to 9 percent of the value of relationships with unshared customers.
+"""
 
 # ------------------------------------------------------------ Working papers
 
@@ -36,7 +42,7 @@ title = "The Misallocated Innovation Subsidies in Space"
 coauthors = ["Sheng Cai", "Ningyuan Jia", "Wei Xiang"]
 status = "Draft available upon request"
 abstract = """
-Knowledge spillovers provide a standard Pigouvian justification for innovation subsidies, but the benefits and costs of these subsidies depend on the geographic distribution of knowledge flows. We examine the optimal spatial allocation of innovation subsidies when firms choose between innovation and imitation, and both activities compete for scarce local research resources. Chinese manufacturers innovate more and learn less after subsidies begin, more so where outside knowledge is easier to reach. In a dynamic spatial model, compared to the equilibrium growth path under 2010 incentives, the BGP-optimized policy increases incentives in some regions and reduces them in others, resulting in a 13.65% increase in long-run productivity and a 6.71% increase in household welfare.
+Knowledge spillovers provide a standard Pigouvian justification for innovation subsidies, but the benefits and costs of these subsidies depend on the geographic distribution of knowledge flows. We examine the optimal spatial allocation of innovation subsidies when firms choose between innovation and imitation, and both activities compete for scarce local research resources. Using matched administrative data on Chinese manufacturing firms, we find that subsidies increase innovation but reduce imitation; in regions where external knowledge is more readily available, both effects are stronger, and firms face less favorable productivity outcomes. We construct a dynamic spatial model to examine how these two forces shape optimal innovation incentives. Compared to the equilibrium growth path under 2010 incentives, the BGP-optimized policy increases incentives in some regions and reduces them in others, resulting in a 13.65% increase in long-run productivity and a 6.71% increase in household welfare. Implementing the BGP-optimized policy in 2010 would divert researchers away from imitation before new inventions diffuse, causing an initial 0.94% decline in lifetime household welfare. The transition-optimized policy expands innovation in coastal regions while preserving more early imitation, resulting in a 0.58% increase in lifetime welfare compared to the 2010 baseline. With innovation incentives maintained at 2010 levels, a 10% reduction in domestic or international trade costs would broaden access to imitable technologies, increasing long-term welfare by 3.13% and 1.75%, respectively.
 """
 
 [[paper]]
@@ -44,9 +50,7 @@ section = "working"
 title = "The Imitation Margin and Optimal Innovation Policy"
 coauthors = ["Sheng Cai", "Ningyuan Jia", "Wei Xiang"]
 status = "Draft available upon request"
-abstract = """
-What do innovation subsidies cost in forgone technology adoption? We measure learning as the part of firm productivity that own innovation does not explain, and check it against recorded technology purchases and imitative patent text. Chinese manufacturers innovate more and learn less once subsidies begin, productivity can fall, and both responses disappear when subsidies end. In a dynamic model, we show the aggregate importance of this mechanism and the corresponding optimal innovation policies.
-"""
+# Owner's choice (2026-12-14): no abstract for this paper.
 
 [[paper]]
 section = "working"
@@ -67,6 +71,10 @@ Can trade integration raise productivity while reducing innovation? Exploiting t
 section = "working"
 title = "Search Frictions and the Origins of Markups in Production Networks"
 coauthors = ["Xinghua Deng", "Ningyuan Jia"]
+# Abstract from the CV (2026-12-04); the paper draft has no abstract yet.
+abstract = """
+What sets markups within narrow markets? Using the universe of Chinese VAT invoices, which records each buyer's suppliers of each input, we find that markups fall with the number of suppliers a seller's buyers choose from and do not rise with seller concentration; an exogenous one standard deviation expansion of choice sets lowers markups by 2.6 log points. In a search model of production networks, frictions lower welfare by 24.0 log points, of which the markup wedge accounts for only 0.41.
+"""
 
 # ---------------------------------------------------------- Work in progress
 
@@ -79,6 +87,9 @@ coauthors = ["Qihang Zhang"]
 section = "progress"
 title = "State-Dependent Dynamic Gains from Trade"
 coauthors = ["Ningyuan Jia", "Huben Liu"]
+abstract = """
+Does protecting an industry from imports raise or lower its innovation? Using the text of 19.1 million patents in 43 countries, we find that a higher tariff lowers breakthrough patenting where the industry relies little on imports, barely changes it where it relies heavily on imports, and lowers knowledge diffusion from the taxed source in both. In an estimated model, a tariff raises the home profit of new techniques and removes the foreign sellers that researchers learn from; it can raise innovation only where imports supply over half the home market. Governments that set tariffs as if technology were fixed expect welfare gains; in 33 of 39 countries they obtain losses.
+"""
 
 [[paper]]
 section = "progress"
