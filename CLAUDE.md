@@ -36,7 +36,7 @@ Never remove the Google and Bing verification tags (`google_site_verification`, 
 
 ## Writing rules
 
-- Copy abstracts verbatim from the newest paper draft (the CV only when the draft has none). Do not rewrite them or change numbers.
+- Show an abstract only for the papers that `CLAUDE.local.md` allows; every other paper is title only. Copy abstracts verbatim from the newest paper draft. Do not rewrite them or change numbers.
 - Quote an epigraph only after checking it word for word against the original text.
 - New English prose goes through the owner's humanizer pass. No em dashes; keep en dashes in numeric ranges.
 - Use "Weizhe (Aaron) Wang" in headings and "Weizhe Wang" in metadata.
