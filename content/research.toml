@@ -69,6 +69,12 @@ title = "Search Frictions and the Origins of Markups in Production Networks"
 coauthors = ["Xinghua Deng", "Ningyuan Jia"]
 # Owner's choice (2026-12-18): no abstract on the site for this paper.
 
+[[paper]]
+section = "working"
+title = "Market Power or Mismeasurement? Evidence from Firm-to-Firm Transactions"
+coauthors = ["Xinghua Deng", "Ningyuan Jia"]
+# Owner's choice (2026-12-25): title and authors only.
+
 # ---------------------------------------------------------- Work in progress
 
 [[paper]]

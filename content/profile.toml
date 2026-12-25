@@ -27,7 +27,7 @@ webstat_id = 2193855
 updated = "December 2026"
 
 fields_primary = ["Macroeconomics", "Economic Growth and Innovation", "Theory of the Firm"]
-fields_secondary = ["Spatial Economics", "Firm Dynamics and Production Networks"]
+fields_secondary = ["Spatial Economics", "Firm Dynamics and Production Networks", "Political Economics"]
 
 # Paragraphs are separated by a blank line.
 bio = """
